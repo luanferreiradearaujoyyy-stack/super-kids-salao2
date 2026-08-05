@@ -1,0 +1,7 @@
+<svg width="220" height="64" viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="6" width="52" height="52" rx="18" fill="#2DA9FF"/>
+  <circle cx="26" cy="24" r="7" fill="#FFD32A"/>
+  <path d="M12 44c4-10 24-10 28 0" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <text x="62" y="30" font-family="Baloo 2, Arial, sans-serif" font-size="22" font-weight="700" fill="#173B52">Super Kids</text>
+  <text x="62" y="50" font-family="Nunito, Arial, sans-serif" font-size="12" font-weight="600" fill="#2DA9FF">Salão Infantil</text>
+</svg>
